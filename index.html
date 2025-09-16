@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blossomia – Flower Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Carme&family=Shanti&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">Blossomia</div>
+        <nav class="nav">
+          <a href="#about">About Us</a>
+          <a href="#catalog">Catalog</a>
+          <a href="#contacts">Contacts</a>
+          <span
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            role="button"
+            tabindex="0"
+          >
+            <img
+              class="icon menu"
+              src="img/icons/icon-hamburger.png"
+              alt="Menu"
+            />
+          </span>
+        </nav>
+        <div class="user-icons" aria-hidden="true">
+          <img
+            class="icon like"
+            src="img/icons/icon-like.png"
+            alt="Favorites"
+          />
+          <img
+            class="icon search"
+            src="img/icons/icon-search.png"
+            alt="Search"
+          />
+          <img class="icon cart" src="img/icons/icon-cart.png" alt="Cart" />
+          <img class="icon user" src="img/icons/icon-user.png" alt="Account" />
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile drawer navigation -->
+    <div class="backdrop" id="backdrop" hidden></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav">
+        <a href="#about">About Us</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+    </aside>
+
+    <main>
+      <!-- First-section -->
+      <section class="section hero" id="home">
+        <div class="container hero-inner">
+          <div class="hero-media">
+            <img src="img/hero-bouquet.png" alt="Bouquet hero" />
+          </div>
+          <div class="hero-text">
+            <h1>Discover Our Flower Shop's Delightful Collection</h1>
+            <p>
+              Welcome to our enchanting flower emporium, where beauty blossoms
+              and dreams take shape. Step into a world of vibrant colors,
+              captivating fragrances, and artistry that will leave you
+              spellbound.
+            </p>
+            <div class="hero-cta">
+              <a class="btn" href="#catalog">Our Catalog</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Second-section -->
+      <section class="section popular">
+        <div class="container">
+          <div class="popular-head">
+            <h2>Unveiling Our Popular Bouquet Collection</h2>
+            <p>
+              At Our Store, we take pride in offering a stunning selection of
+              the most popular flowers that capture hearts and inspire joy.
+              Explore our floral paradise and discover the timeless beauty of
+              these beloved blooms.
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-media">
+                <img src="img/roses-bouquet.png" alt="Enchanted Petals" />
+              </div>
+              <h3>Enchanted Petals</h3>
+              <p class="price">from 50 Euro</p>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="img/mixed-bouquet.png" alt="Harmony Bouquet" />
+              </div>
+              <h3>Harmony Bouquet</h3>
+              <p class="price">from 70 Euro</p>
+            </article>
+
+            <article class="card">
+              <div class="card-media">
+                <img src="img/orchids.png" alt="Whispering Blooms" />
+              </div>
+              <h3>Whispering Blooms</h3>
+              <p class="price">from 40 Euro</p>
+            </article>
+          </div>
+
+          <div class="section-cta">
+            <a class="btn" href="#catalog">See Catalog</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Third-section -->
+      <section class="section about" id="about">
+        <div class="container about-inner">
+          <div class="about-text">
+            <h2>A Fragrant Tale: Weaving Memories with Flowers</h2>
+            <p>
+              Blossomia Flower Store sprouted from a passion for nature's
+              exquisite blooms, cultivating a haven where the beauty of flowers
+              could inspire and uplift. Each flower that graces our store is
+              carefully selected, ensuring that only the freshest and most
+              vibrant petals find their way into our arrangements.
+            </p>
+            <p>
+              With meticulous attention to detail, our skilled florists handpick
+              the freshest blossoms, crafting enchanting arrangements that
+              become symbols of love, joy, and beauty in life's precious
+              moments. Whether you want to surprise a loved one or decorate an
+              event, Blossomia Flower Store is the perfect choice.
+            </p>
+            <a class="btn" href="#about">Read More</a>
+          </div>
+          <div class="about-media">
+            <img src="img/about-flowers.png" alt="Florist making arrangement" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Fourth-section (Catalog grid) -->
+      <section class="section catalog-grid" id="catalog">
+        <div class="container">
+          <h2>Catalog of Floral Delights for Every Occasion</h2>
+          <div class="grid">
+            <article class="item">
+              <img src="img/sunflowers.png" alt="Enchanted Petals" />
+              <div class="item-info">
+                <h3>Enchanted Petals</h3>
+                <p class="price">70 Euro</p>
+              </div>
+            </article>
+            <article class="item">
+              <img src="img/roses-bouquet.png" alt="Floral Harmony" />
+              <div class="item-info">
+                <h3>Floral Harmony</h3>
+                <p class="price">80 Euro</p>
+              </div>
+            </article>
+            <article class="item">
+              <img src="img/mixed-bouquet.png" alt="Whispering Meadows" />
+              <div class="item-info">
+                <h3>Whispering Meadows</h3>
+                <p class="price">45 Euro</p>
+              </div>
+            </article>
+            <article class="item">
+              <img src="img/orchids.png" alt="Springtime Serenade" />
+              <div class="item-info">
+                <h3>Springtime Serenade</h3>
+                <p class="price">65 Euro</p>
+              </div>
+            </article>
+            <article class="item">
+              <img src="img/roses-bouquet.png" alt="Serene Bliss" />
+              <div class="item-info">
+                <h3>Serene Bliss</h3>
+                <p class="price">60 Euro</p>
+              </div>
+            </article>
+            <article class="item">
+              <img src="img/mixed-bouquet.png" alt="Blooming Splendor" />
+              <div class="item-info">
+                <h3>Blooming Splendor</h3>
+                <p class="price">50 Euro</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="section-cta">
+            <a class="btn">Open More</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fifth-section (Offer) -->
+      <section class="section offer">
+        <div class="container offer-inner">
+          <div class="offer-text">
+            <h2>20% Off Your First Purchase at Our Store!</h2>
+            <p>
+              At our store, we believe in celebrating new beginnings. That's why
+              we're thrilled to offer an exclusive deal for first-time
+              customers. Enjoy a remarkable 20% off on your inaugural purchase
+              with us. Delight in selecting from our wide range of high-quality
+              products, handpicked and crafted with utmost care.
+            </p>
+            <a class="btn">Order</a>
+          </div>
+          <div class="offer-media">
+            <img src="img/roses-bouquet.png" alt="Offer bouquet" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Sixth-section (Follow) -->
+      <section class="section follow">
+        <div class="container follow-inner">
+          <h2>Stay Connected: Follow Our Floral Journey</h2>
+          <div class="follow-body">
+            <div class="follow-media">
+              <img src="img/mixed-bouquet.png" alt="Floral collage" />
+            </div>
+            <div class="follow-text">
+              <p class="handle">@blossomiaflowerstudio</p>
+              <p>
+                Be the first to know about our exciting events, exclusive
+                offers, and new arrivals. Join our floral community and let us
+                fill your feed with beauty and botanical wonders. Follow us
+                today and embark on a blooming journey that will ignite your
+                passion for all things floral.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seventh-section (Footer) -->
+      <footer class="site-footer" id="contacts">
+        <div class="container footer-top">
+          <div class="footer-col">
+            <div class="logo">Blossomia</div>
+          </div>
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <ul>
+              <a href="#about">About Us</a>
+              <a href="#catalog">Catalog</a>
+              <a href="#contacts">Contacts</a>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li>Delivery & Payment</li>
+              <li>Help & Support</li>
+              <li>24/7H Services</li>
+            </ul>
+          </div>
+          <div class="footer-col contact">
+            <h4>+123 456 789</h4>
+            <p>blossomia@gmail.com</p>
+            <p>789 Spring Lane Roseville, CA 98765 United States</p>
+            <p>10:00 - 19:00</p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p>Blossomia ©Copyright 2025. All rights reserved.</p>
+        </div>
+      </footer>
+    </main>
+    <script src="javascript/menu.js"></script>
+  </body>
+</html>
